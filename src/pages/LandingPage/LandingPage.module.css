@@ -1,0 +1,39 @@
+.container {
+  /* This creates a scrollable area */
+  height: 200vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: clamp(5rem, 30vw, 25rem); /* Responsive font size */
+  line-height: 1;
+  text-align: center;
+  position: sticky;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  
+  /* Set the initial weight */
+  font-weight: 100;
+  /* Animate the variable font weight setting */
+  font-variation-settings: 'wght' var(--font-weight, 100);
+}
+
+.enterLink {
+  position: absolute;
+  bottom: 5vh;
+  font-size: 1.2rem;
+  color: var(--color-text);
+  text-decoration: none;
+  opacity: 0.5;
+  transition: opacity 0.3s;
+}
+
+.enterLink:hover {
+  opacity: 1;
+}

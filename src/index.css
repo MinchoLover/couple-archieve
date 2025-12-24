@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+  
+  --color-background: #1C1A1A; /* Softer, warmer dark */
+  --color-text: #FDF8F5; /* Warm Ivory */
+  --color-accent: #E6A4B4; /* Soft Pink */
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  /* Hide default cursor to replace with custom one */
+  cursor: none;
+}
